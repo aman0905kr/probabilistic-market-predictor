@@ -1,0 +1,13 @@
+stages:
+  train_intraday_baseline:
+    cmd: .venv/bin/python -m src.models.train_intraday_baseline --interval 5m
+    deps:
+      - src/models/train_intraday_baseline.py
+      - src/experiment_tracking.py
+      - data/raw/intraday/stocks
+    outs:
+      - reports/intraday_model_metrics.csv
+      - reports/intraday_model_predictions.csv
+    metrics:
+      - reports/dvc_metrics.json:
+          cache: false

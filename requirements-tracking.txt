@@ -1,0 +1,9 @@
+# Optional experiment tracking tools.
+# Install when you are ready to use every tracking backend:
+# .venv/bin/python -m pip install -r requirements-tracking.txt
+
+mlflow
+tensorboard
+torch
+wandb
+dvc
